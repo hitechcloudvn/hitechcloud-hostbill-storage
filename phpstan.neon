@@ -1,0 +1,11 @@
+parameters:
+    level: 6
+    paths:
+        - includes/modules/Hosting/hitechcloud_storage
+
+    bootstrapFiles:
+        - core/stubs/hostbill.php
+        - core/includes/modules/Other/hitechcloud_reseller/vendor/autoload.php
+    scanDirectories:
+        - core/includes/modules/Other/hitechcloud_reseller/lib
+    treatPhpDocTypesAsCertain: false
